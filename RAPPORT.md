@@ -8,7 +8,7 @@ Pour chaque étape : la mesure obtenue (reprise de `results/mesures.json`), la l
 
 | Étape | Base | Mesure obtenue | Limite constatée | Pourquoi passer à la suivante |
 | --- | --- | --- | --- | --- |
-| 1 | PostgreSQL | | | |
+| 1 | PostgreSQL |On a 10 locations confirmé (sur 10 unité et 50 clients). Le catalogue à 18 colonnes d'attributs avec 82.1% qui sont vides. Une recherche à 3 critères avec table large prend 3.185ms et pour l'EAV 5.731ms. l'EAV a besoin de 3 jointures|Pour la vitesse il n'y a pas vraiment de limite, PostgreSQL reste bien pour ce genre de cas et gagranti l'abscence de surréservation. La seul contrainte est que beacoup de colonnes sont vides pour la table large, ou alors il faut faire plusieurs jointure qui peuvent être couteuse avec EAV. | On passe à la suivante car mangodb corrige exactement ce problème, chaque équipement à ces propres attribut ce qui retire toutes ces colonnes vides pour la table large et évite de rajouter une jointure pour un nouveau critère comme pour l'EAV.|
 | 2 | MongoDB | | | |
 | 3 | Redis | | | |
 | 4 | Cassandra | | | |
