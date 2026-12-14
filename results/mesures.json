@@ -6,5 +6,64 @@
     "recherche à 3 critères, table large (ms)": 3.185,
     "recherche à 3 critères, EAV (ms)": 5.731,
     "jointures en EAV pour 3 critères": 3
+  },
+  "etape 2": {
+    "location naïve : locations confirmées pour 10 unités": 46,
+    "location atomique : locations confirmées pour 10 unités": 10,
+    "lecture d'une fiche, 1 client, p95 (ms)": 0.614,
+    "lecture d'une fiche, 16 clients, p95 (ms)": 1.925,
+    "lecture d'une fiche, 16 clients, débit (par s)": 13553
+  },
+  "etape 3": {
+    "fiche depuis MongoDB, 16 clients, p95 (ms)": 2.03,
+    "fiche depuis le cache, 16 clients, p95 (ms)": 1.415,
+    "fiche depuis MongoDB, 16 clients, débit (par s)": 13125,
+    "fiche depuis le cache, 16 clients, débit (par s)": 20794,
+    "durée d'affichage d'un tarif périmé (s), cache de 10 s": 10.0,
+    "octets par événement dans Redis": 38,
+    "un an d'historique en mémoire (Go)": 413
+  },
+  "etape 4": {
+    "débit d'écriture (événements par seconde)": 2316,
+    "20 dernières pages d'un client (ms)": 3.858,
+    "requête hors clé avec ALLOW FILTERING (ms)": 52.762,
+    "lecture ONE, 3 nœuds en service": "répond (2.256 ms)",
+    "lecture QUORUM, 3 nœuds en service": "répond (2.598 ms)",
+    "lecture ALL, 3 nœuds en service": "répond (3.503 ms)",
+    "lecture ONE, 2 nœuds en service": "répond (3.65 ms)",
+    "lecture QUORUM, 2 nœuds en service": "répond (3.798 ms)",
+    "lecture ALL, 2 nœuds en service": "ÉCHEC (NoHostAvailable)"
+  },
+  "etape 5": {
+    "2 sauts, Cypher (ms)": 7.39,
+    "2 sauts, SQL (ms)": 58.446,
+    "3 sauts, Cypher (ms)": 39.158,
+    "3 sauts, SQL (ms)": 1620.637,
+    "« ponceuse pour la terrasse » : équipements pour la terrasse parmi 50 trouvés par le nom": 21,
+    "équipements pour la terrasse introuvables par le nom": 337
+  },
+  "etape 6": {
+    "ef_search choisi": 320,
+    "rappel@10 à ce réglage": 0.829,
+    "MRR · mots · mots-clés": 1.0,
+    "MRR · mots · intention": 0.62,
+    "MRR · mots · référence": 1.0,
+    "MRR · sens · mots-clés": 0.5,
+    "MRR · sens · intention": 0.64,
+    "MRR · sens · référence": 0.0,
+    "MRR · fusion · mots-clés": 1.0,
+    "MRR · fusion · intention": 0.88,
+    "MRR · fusion · référence": 0.81
+  },
+  "etape 7": {
+    "location directe sur quatre bases, 2 articles (ms)": 34.498,
+    "location directe, panne du graphe : locations vues en erreur (sur 20)": 7,
+    "location directe, panne du graphe : incohérences restantes": 7,
+    "location fiable, panne du graphe : locations vues en erreur (sur 20)": 0,
+    "location fiable : événements en attente à la fin de la panne": 7,
+    "location fiable : incohérences avant rattrapage": 33,
+    "location fiable : incohérences après rattrapage": 0,
+    "rattrapage des événements en attente (ms)": 205.3,
+    "location fiable sur quatre bases, 2 articles (ms)": 34.185
   }
 }
